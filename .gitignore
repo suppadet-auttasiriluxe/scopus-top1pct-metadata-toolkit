@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Article-level exports & working directories (aggregate benchmark CSV in data/ remains tracked)
+*.ris
+*.json
+output/
+downloads/
+data/*.ris
+data/*.json
+
+# R session, IDE & OS artifacts
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
