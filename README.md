@@ -65,7 +65,9 @@ Lightweight R script ([`src/parse_ris_citations.R`](src/parse_ris_citations.R)) 
 
 ### 4. Reference Benchmark Dataset (`data/publication_counts_2025-01-18.csv`)
 
-Aggregate Scopus field-by-year publication totals and top-1% targets (`2017–2024`) captured on **January 18, 2025** ([`data/publication_counts_2025-01-18.csv`](data/publication_counts_2025-01-18.csv)).
+Aggregate Scopus field-by-year publication totals and top-1% targets (`2017–2024`) captured on **January 18, 2025** ([`data/publication_counts_2025-01-18.csv`](data/publication_counts_2025-01-18.csv)):
+
+![Scopus Top 1% Publication Counts Across 27 ASJC Fields (2017–2024)](docs/images/scopus_top1pct_counts_table.jpg)
 
 ---
 
@@ -114,6 +116,9 @@ Rscript src/parse_ris_citations.R path/to/your_export.ris
 │   └── parse_ris_citations.R           # R script parsing N1/UR fields from .ris exports
 ├── data/
 │   └── publication_counts_2025-01-18.csv  # Aggregate 27-field x 2017-2024 Scopus benchmark
+├── docs/
+│   └── images/
+│       └── scopus_top1pct_counts_table.jpg # Snapshot of 27 ASJC fields x 2017-2024 top-1% counts
 ├── .env.example                        # Template for SCOPUS_API_KEY & optional SCOPUS_INST_TOKEN
 ├── .gitignore                          # Excludes .env, .ris, .json, outputs & R/IDE artifacts
 ├── LICENSE                             # MIT License
